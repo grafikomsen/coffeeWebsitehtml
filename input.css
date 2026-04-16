@@ -3,3 +3,24 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+body {
+    @apply max-w-[1920px] font-Poppins text-green-950 text-sm bg-black mx-auto;
+}
+
+.nav-link {
+    @apply text-lg font-medium duration-300;
+}
+
+.nav-link:hover,
+.active {
+    @apply text-green-700;
+}
+
+.nav-icon {
+    @apply grid w-8 h-8 text-sm font-medium duration-300 border-2 rounded-full place-items-center;
+}
+
+.nav-icon:hover {
+    @apply text-green-700 border-green-700 rounded-full shadow-md;
+}
